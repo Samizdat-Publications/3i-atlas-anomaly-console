@@ -6,13 +6,14 @@
   "version": "1.0.0",
   "kind": "dashboard",
   "started": "2026-07-25",
-  "updated": "2026-11-01",
+  "updated": "2026-11-22",
   "tech": [
     "JavaScript",
     "Three.js",
     "Web Audio",
     "JPL Horizons"
   ],
+  "models": [],
   "links": {
     "landing": "https://3i-atlas-landing.pages.dev",
     "play": "https://3i-atlas-anomaly-console.pages.dev",
@@ -84,5 +85,9 @@
       "who": "Carrois Apostrophe",
       "licence": "SIL OFL 1.1"
     }
-  ]
+  ],
+  "media": {
+    "film": "showcase/film.mp4",
+    "poster": "showcase/poster.png"
+  }
 }
